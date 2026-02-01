@@ -26,9 +26,13 @@ Variáveis armazenam valores de texto ou numéricos.
 > Python diferencia maiúsculas de minúsculas (nome ≠ Nome).
 
 **Importação de módulos**
+
+
 `import this`
 
 **Comentários**
+
+
 `# Isso é um comentário`
 
 **Estrutura condicional (if / else)**
@@ -38,5 +42,7 @@ Variáveis armazenam valores de texto ou numéricos.
 
 `if idade > 18:`
     `print('Pode dirigir')`
+
+
 `else:`
     `print('Não pode dirigir')`
