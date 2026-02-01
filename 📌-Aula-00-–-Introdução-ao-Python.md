@@ -32,6 +32,8 @@ Variáveis armazenam valores de texto ou numéricos.
 `# Isso é um comentário`
 
 **Estrutura condicional (if / else)**
+
+
 `idade = 16`
 
 `if idade > 18:`
