@@ -40,3 +40,7 @@
 **Executar aplicação**
 
 `streamlit run app.py`
+
+ou
+
+`python -m streamlit run app.py`
